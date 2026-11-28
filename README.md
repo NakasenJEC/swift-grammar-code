@@ -5,7 +5,7 @@ Swift（1年生・後期、2026年度）で使う教材コード（週ごとの 
 ## 最初に1回だけ：Xcode のプロジェクトを作る（9/28 の授業で一緒にやります）
 
 1. Xcode で **File > New > Project... > macOS > Command Line Tool** を選び、名前を `SwiftGrammar` にして作る
-2. 左の一覧で一番上の `SwiftGrammar`（青いアイコン）をクリックし、**TARGETS** の `SwiftGrammar` を選ぶ
+2. 左の一覧でいちばん上の行にある `SwiftGrammar` をクリックし、**TARGETS** の `SwiftGrammar` を選ぶ
 3. **Build Settings** タブを開き、**All** を選んで、右上の検索欄に `Swift Language Version` と入れる
 4. 「Swift Compiler - Language」の中の「Swift Language Version」の値を **Swift 6** にする
 5. このプロジェクトを学期の最後まで使います。消さないでください。作り直したときは 2〜4 をもう一度やります
