@@ -44,8 +44,8 @@ ZIP でのダウンロードは使いません。week02 までは、`SwiftGramma
 | week01 | 型と制御構文の再確認、配列・辞書・範囲 | [week01/main.swift](week01/main.swift) | [01 型と制御構文、配列・辞書・範囲](reference/01_basics.md) |
 | week02 | Optional | [week02/main.swift](week02/main.swift) | [02 Optional](reference/02_optional.md) |
 | week03 | 関数 | [week03/main.swift](week03/main.swift) | 準備中 |
-| week04 | 構造体とクラス、値型と参照型 | 12/3 公開 | 12/3 公開 |
-| week05 | 列挙型と switch | 12/10 公開 | 12/10 公開 |
+| week04 | 構造体とクラス、値型と参照型 | [week04/main.swift](week04/main.swift) | 準備中 |
+| week05 | 列挙型と switch | [week05/main.swift](week05/main.swift) | 準備中 |
 | week06 | クロージャと高階関数 | 12/17 公開 | 12/17 公開 |
 | week07 | プロトコルと extension | 1/7 公開 | 1/7 公開 |
 | week08 | エラー処理とジェネリクス入門 | 1/14 公開 | 1/14 公開 |
